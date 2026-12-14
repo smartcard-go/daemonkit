@@ -7,7 +7,7 @@ require (
 	connectrpc.com/connect/v2 v2.2.0
 	github.com/awnumar/memguard v0.23.0
 	github.com/godbus/dbus/v5 v5.2.4
-	github.com/smartcard-go/clikit v0.0.0-20261214100715-a43ac227bb85
+	github.com/smartcard-go/clikit v0.1.0
 	golang.org/x/sys v0.51.0
 	google.golang.org/protobuf v1.36.12
 )
